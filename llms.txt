@@ -16,5 +16,6 @@
 - [Pulse and guarantee](science/frontier.md#pulse-and-guarantee) gives the exact deadline and the closed-form optimum survival at any deadline. The finite-deadline optimum concerns deterministic coherent drives.
 - [Hyperbolic comparison](science/frontier.md#proof-by-hyperbolic-comparison) proves the all-waveform optimum under the model.
 - [Optional terminal filter](science/frontier.md#optional-terminal-filter) gives an additional physical operation with explicit rejection cost.
+- [Phase sensing](science/phase-sensing.md) gives the aligned single-sensor QFI frontier and a ten-sensor comparison between equalized and unequal survival.
 - [Calibration](science/robustness.md) distinguishes input-dependent loss from coherent error in the surviving logical qubit.
 - [Related work](references/RELATED_WORK.md) identifies inherited constant-drive physics, echo and filtering techniques, and mathematical tools.

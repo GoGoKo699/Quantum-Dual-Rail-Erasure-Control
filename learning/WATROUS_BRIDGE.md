@@ -94,3 +94,18 @@ calibration affect that return. The [related-work
 account](../references/RELATED_WORK.md) gives the sources for the physical
 generator and the geometric comparison. The anchor supplies the channel
 language used to express and test the result.
+
+## From the survivor channel to phase readout
+
+Sections 2.2–2.3 of Watrous supply the channel and measurement description. Align
+the already encoded phase basis with the calibrated right singular modes
+of the pulse. The vacuum probability is phase independent in that basis.
+Multiply the phase information of the normalized survivor by its survival
+probability to account for every trial. In the [two-rail example](#a-two-rail-example),
+the best input puts probability one third on the lossless rail, giving
+single-sensor QFI four ninths. Applying the terminal filter lowers the
+optimum to one quarter.
+
+The [sensing calculation](../science/phase-sensing.md) derives that
+optimization and shows how a ten-sensor array can favor a different
+waveform at the same loss rates and deadline.
