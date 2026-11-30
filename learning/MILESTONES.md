@@ -320,9 +320,9 @@ claims and proofs.
 
 **Prerequisites.** [M06](#m06-the-weakest-surviving-input), [M07](#m07-state-independent-erasure), [M08](#m08-channel-distance-and-exact-success), [M17](#m17-the-survival-spectrum-before-the-return).
 
-**Conceptual connection.** The operation attenuates the stronger singular mode and realizes exact success at any deadline at the cost of additional erasures.
+**Conceptual connection.** The operation attenuates the stronger singular mode and realizes exact success at any deadline at the cost of additional erasures. In an aligned phase-sensing experiment the same attenuation can discard phase information.
 
-**Canonical sources.** [Finite-time analysis](../science/frontier.md#optional-terminal-filter) · [Watrous bridge](WATROUS_BRIDGE.md)
+**Canonical sources.** [Finite-time analysis](../science/frontier.md#optional-terminal-filter) · [Watrous bridge](WATROUS_BRIDGE.md) · [Sensing calculation](../science/phase-sensing.md#exact-single-sensor-deadline-frontier)
 
 ### M26 Why the terminal filter is optimal
 
@@ -380,6 +380,6 @@ claims and proofs.
 
 **Prerequisites.** [M12](#m12-the-operational-comparison), [M23](#m23-the-finite-time-optimum), [M26](#m26-why-the-terminal-filter-is-optimal), [M27](#m27-calibration-error-and-the-loss-flag), [M28](#m28-reading-the-experimental-scale), [M29](#m29-attribution-and-evidence).
 
-**Conceptual connection.** Connect the invariant determinant and curvature bound to the optimal achievable erasure channel. Use the final scope to evaluate proposed changes such as a new noise source or a different control resource.
+**Conceptual connection.** Connect the invariant determinant and curvature bound to the optimal achievable erasure channel. Use the final scope to evaluate proposed changes such as a new noise source or a different control resource. Compare the erasure objective with the ten-sensor experiment at the same deadline and drive cap.
 
-**Canonical sources.** [Physical model](../science/model.md) · [Finite-time analysis](../science/frontier.md) · [Robustness analysis](../science/robustness.md) · [Related work](../references/RELATED_WORK.md)
+**Canonical sources.** [Physical model](../science/model.md) · [Finite-time analysis](../science/frontier.md) · [Robustness analysis](../science/robustness.md) · [Related work](../references/RELATED_WORK.md) · [Ten-sensor example](../science/phase-sensing.md#ten-sensors-can-favor-leaving-the-coupling-off)

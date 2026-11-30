@@ -13,6 +13,8 @@ state dependence and what survival it can guarantee at any deadline.
 - Read the [model](../science/model.md), [frontier proof](../science/frontier.md)
   and [robustness analysis](../science/robustness.md) for precise hypotheses
   and derivations.
+- Use [phase sensing before the loss pulse](../science/phase-sensing.md) to
+  compare reference-safe erasure with a phase-estimation objective.
 
 The single educational anchor is John Watrous's *The Theory of Quantum
 Information* (Cambridge University Press, 2018). The bridge identifies the

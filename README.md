@@ -15,6 +15,8 @@ T_*=\frac{\pi}{\sqrt{g^2-a^2}},\qquad g\gt a.
 
 The optimality proof allows time-dependent amplitudes, phases, and detunings. Its comparison class uses two rails, loss active throughout, and deterministic number-preserving coherent control. Near the coupling threshold the earliest exact pulse can sacrifice most excitations. The [finite-time survival formula](science/frontier.md#pulse-and-guarantee) quantifies the option to finish earlier.
 
+In the sister project [Quantum-Erasure-Budget-Metrology](https://github.com/GoGoKo699/Quantum-Erasure-Budget-Metrology), the qubit carries a phase before the loss pulse. The same waveform optimizes [single-sensor phase sensitivity](science/phase-sensing.md#exact-single-sensor-deadline-frontier). A [ten-sensor example](science/phase-sensing.md#ten-sensors-can-favor-leaving-the-coupling-off) achieves higher sensitivity with the drive off, even when exact coherent erasure is possible.
+
 ## Run the pulse and read the flag
 
 1. **Drive the rails.** Take an unknown qubit encoded as one excitation shared between two rails. The loss baths start in vacuum. Use the calibrated decay rates, drive cap and deadline to choose the amplitude in the table. Set the relative detuning to zero and hold the resonant exchange at that amplitude with a fixed phase for the full [pulse interval](science/model.md#physical-model). Loss acts throughout, with no intermediate readout.
